@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tents, from Simon Tatham's Portable Puzzle Collection</title>
+<link rel="stylesheet" href="webapp.css" />
+<script defer src="tents.js"></script>
+<script defer src="webapp.js"></script>
+</head>
+<body>
+<header>
+  <details id="menu">
+    <summary aria-label="Menu">&#9776;</summary>
+    <form id="gamemenu"><ul>
+      <li><button type="button" id="new">New game</button></li>
+      <li><button type="button" id="restart">Restart game</button></li>
+      <li><button type="button" id="solve">Solve game</button></li>
+      <li><button type="button" id="prefs">Preferences...</button></li>
+      <li>Type<ul id="gametype"></ul></li>
+    </ul></form>
+  </details>
+  <h1>Tents</h1>
+</header>
+<main id="puzzle">
+  <noscript>This puzzle needs Javascript and WebAssembly.</noscript>
+  <div id="puzzlecanvascontain">
+    <canvas id="puzzlecanvas" width="1" height="1" tabindex="0"></canvas>
+  </div>
+</main>
+<footer>
+  <button type="button" id="undo">Undo</button>
+  <button type="button" id="redo">Redo</button>
+</footer>
+</body>
+</html>

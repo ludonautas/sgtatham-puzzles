@@ -319,7 +319,8 @@ bool mousedown(int x, int y, int button)
     bool handled;
 
     button = (button == 0 ? LEFT_BUTTON :
-              button == 1 ? MIDDLE_BUTTON : RIGHT_BUTTON);
+              button == 1 ? MIDDLE_BUTTON :
+              button == 3 ? LEFT_BUTTON | MOD_STYLUS : RIGHT_BUTTON);
     handled = midend_process_key(me, x, y, button) != PKR_UNUSED;
     post_move();
     return handled;
